@@ -1,8 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  reactStrictMode: true,
+  output: "export", // Esto genera archivos estaticos
+  images: {
+    unoptimized: true, // Requerido para export estatico
+  },
 };
 
 export default nextConfig;
